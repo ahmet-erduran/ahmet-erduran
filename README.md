@@ -1,9 +1,10 @@
 # Hi, I'm Ahmet Can Erduran
 
 Third-year Computer Engineering student at Kırıkkale University, Türkiye.
-I work on **computer vision that has to run on small hardware**: tracking, detection and the
-compute budgets that decide what is actually possible on a drone or a microcontroller.
-Around that I build robots, automation systems and the occasional game.
+I'm interested in AI and machine learning, computer vision, and the software behind unmanned aerial and ground vehicles.
+Most of what I build sits where software meets hardware: drones, robots, microcontrollers and embedded boards like
+NVIDIA Jetson. I also build AI agents and automation systems, and I'm curious about physics and quantum computing.
+Right now I'm working toward a career in AI engineering and looking for research internships.
 
 ### Computer vision and research
 
