@@ -3,8 +3,9 @@
 Third-year Computer Engineering student at Kırıkkale University, Türkiye.
 I work on **computer vision that has to run on small hardware**: tracking, detection and the
 compute budgets that decide what is actually possible on a drone or a microcontroller.
+Around that I build robots, automation systems and the occasional game.
 
-### What I'm working on
+### Computer vision and research
 
 - **[hybrid-track](https://github.com/ahmet-erduran/hybrid-track)**: a compute-budgeted single-object tracker
   for STM32 microcontrollers, with a Python prototype, a dependency-free C port and on-board validation.
@@ -15,6 +16,27 @@ compute budgets that decide what is actually possible on a drone or a microcontr
 - **TEKNOFEST**: software for our unmanned aerial vehicle team (target tracking and lock-on, NVIDIA Jetson)
   and our unmanned ground vehicle team (system software and image processing).
 
+### Robotics
+
+- **Ground robot drive system**: four hoverboard hub motors driven by ODrive 3.6 controllers,
+  with calibration notes and keyboard teleoperation in Python.
+
+### Automation and AI agents
+
+- **WhatsApp appointment assistant**: books, reminds, cancels and reschedules appointments over WhatsApp
+  for small businesses (barbers, clinics, sports pitches) and sends the owner a daily schedule.
+  Postgres booking engine, n8n workflows, Evolution API, self-hosted per business behind Caddy.
+- **[ScanX-RiskCalculator](https://github.com/ahmet-erduran/ScanX-RiskCalculator)**: an API and GUI that
+  outputs risk factors from CVE datasets.
+- **[certificate-generator](https://github.com/ahmet-erduran/certificate-generator)**: a web tool that prints
+  participant names from an Excel list onto a PDF certificate template; drag the name into place, preview live,
+  export at 300 DPI.
+
+### Other projects
+
+- **REKURTOR**: a third-person WWII alternate-history action roguelite prototype in Godot 4.
+- **Gözcü**: a personal crypto market dashboard and alert system (in design).
+
 ### Experience
 
 - **R&D Intern**, YENTE, Ankara (summer 2026)
@@ -24,7 +46,8 @@ compute budgets that decide what is actually possible on a drone or a microcontr
 
 - **[ml-learning-log](https://github.com/ahmet-erduran/ml-learning-log)**: my study notes on classical ML
   and deep learning, from hand-computed examples to Karpathy's micrograd.
+- Quantum computing basics with Qiskit.
 
-**Tools:** Python, C, PyTorch, OpenCV, scikit-learn, STM32, NVIDIA Jetson, n8n
+**Tools:** Python, C, PyTorch, OpenCV, scikit-learn, STM32, NVIDIA Jetson, ODrive, n8n, PostgreSQL, Docker, Godot
 
 📫 aahmeterduran@gmail.com
